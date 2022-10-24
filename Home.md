@@ -1,0 +1,2 @@
+Welcome to the HealthCare_AnalyticsSQL wiki!
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F03xdeDG4m4n0gJG3CbFNIgm-16..v1591107245.png&imgrefurl=https%3A%2F%2Fwww.pcmag.com%2Fhow-to%2Fhow-to-check-your-internet-speed&tbnid=FzAnajMWOTI7fM&vet=12ahUKEwjf0ImR4Pf6AhULLbcAHb5NAvgQMygAegUIARDfAQ..i&docid=Tp_k7GYR46MuwM&w=923&h=718&q=online%20speed%20test&ved=2ahUKEwjf0ImR4Pf6AhULLbcAHb5NAvgQMygAegUIARDfAQ)
